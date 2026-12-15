@@ -1,0 +1,4551 @@
+{
+ "name": "Hollow March assets",
+ "units": "metres",
+ "up": "+Y",
+ "texturesFunnel": "https://gostrogis.github.io/HOLLOW-MARCH-TEXTURES/",
+ "textureNote": "GLB materials carry extras.surface naming a HOLLOW-MARCH-TEXTURES surface (or null). Apply that surface's diff/nor/rough/ao maps at load; TEXCOORD_0 is box-projected at the surface tiling scale. baseColorFactor is already reskinned, so models also read correctly untextured.",
+ "kits": {
+  "ruined-stone-wood": "Desaturated, darkened; moss stone/timber surfaces, brick, worn stone.",
+  "rusty-steampunk": "Hues pulled to rust, saturation capped, roughness up; rust_metal/metal_siding surfaces.",
+  "demonic-cyberpunk": "Dark violet shift, metalness up; lamp/led/glass materials emissive violet; kiln black brick / slate surfaces where mapped."
+ },
+ "assets": [
+  {
+   "slug": "ahu-6m",
+   "kit": "demonic-cyberpunk",
+   "file": "models/ahu-6m.glb",
+   "bytes": 42192,
+   "triangles": 620,
+   "bboxMetres": {
+    "min": [
+     -3.75,
+     0.0,
+     -1.41
+    ],
+    "max": [
+     3.045,
+     2.4,
+     1.225
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "plant-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "cab-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "aluminium",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "galvanised",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div21/ahu-6m.obj",
+    "blobSha": "3dacbcabf79bdd1f72b7eb84c43e23cd5e909e1a",
+    "bytes": 47101,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "billboard-digital",
+   "kit": "demonic-cyberpunk",
+   "file": "models/billboard-digital.glb",
+   "bytes": 259612,
+   "triangles": 6572,
+   "bboxMetres": {
+    "min": [
+     -7.345,
+     0.0,
+     -1.009
+    ],
+    "max": [
+     7.345,
+     12.06,
+     0.9
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "led-screen",
+     "surface": null
+    },
+    {
+     "source": "galvanised",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "grating",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cadv/billboard-digital.obj",
+    "blobSha": "ea10720685c98ff42340dc81b114a0841945839f",
+    "bytes": 451440,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lod1": {
+    "file": "models/billboard-digital-lod1.glb",
+    "bytes": 21140,
+    "triangles": 1052,
+    "method": "vertex clustering 0.119 m grid"
+   },
+   "lodNote": "lod1 beyond ~60 m, impostor/cull beyond ~180 m"
+  },
+  {
+   "slug": "bldg-data-hall",
+   "kit": "demonic-cyberpunk",
+   "file": "models/bldg-data-hall.glb",
+   "bytes": 145852,
+   "triangles": 2404,
+   "bboxMetres": {
+    "min": [
+     -45.25,
+     -0.2,
+     -20.25
+    ],
+    "max": [
+     45.25,
+     11.686,
+     20.25
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete",
+     "surface": "concrete"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "galvanised",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "glass-dark",
+     "surface": null
+    },
+    {
+     "source": "cladding",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/buildings2/bldg-data-hall.obj",
+    "blobSha": "ce39ec3f53d09fe4954457da2dd0ed7a70520809",
+    "bytes": 193171,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "bldg-substation-kiosk",
+   "kit": "demonic-cyberpunk",
+   "file": "models/bldg-substation-kiosk.glb",
+   "bytes": 10616,
+   "triangles": 96,
+   "bboxMetres": {
+    "min": [
+     -3.05,
+     0.0,
+     -1.55
+    ],
+    "max": [
+     3.05,
+     2.64,
+     1.55
+    ]
+   },
+   "materials": [
+    {
+     "source": "cladding",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "plant-yellow",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/buildings/bldg-substation-kiosk.obj",
+    "blobSha": "d04cf0a254f893f8f29fb6af3f22aa76e80b3710",
+    "bytes": 7548,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "cabinet-telecom",
+   "kit": "demonic-cyberpunk",
+   "file": "models/cabinet-telecom.glb",
+   "bytes": 23488,
+   "triangles": 312,
+   "bboxMetres": {
+    "min": [
+     -0.65,
+     0.0,
+     -0.3
+    ],
+    "max": [
+     0.65,
+     1.5,
+     0.3
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cutil/cabinet-telecom.obj",
+    "blobSha": "7948595ca1d87aa3f14cac4e70f36b7c5bd57946",
+    "bytes": 25221,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "chiller-750kw",
+   "kit": "demonic-cyberpunk",
+   "file": "models/chiller-750kw.glb",
+   "bytes": 134128,
+   "triangles": 2128,
+   "bboxMetres": {
+    "min": [
+     -3.8,
+     0.0,
+     -1.419
+    ],
+    "max": [
+     3.8,
+     2.6,
+     1.505
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "cab-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "aluminium",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "grating",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "plant-blue",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "plant-red",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/mep2/chiller-750kw.obj",
+    "blobSha": "fb3ab54621eda6ddab919922914e68d402ecfc35",
+    "bytes": 178482,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "cooling-tower-2mw",
+   "kit": "demonic-cyberpunk",
+   "file": "models/cooling-tower-2mw.glb",
+   "bytes": 31068,
+   "triangles": 472,
+   "bboxMetres": {
+    "min": [
+     -2.25,
+     0.0,
+     -1.3
+    ],
+    "max": [
+     2.25,
+     3.4,
+     1.517
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "plant-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "plant-blue",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/mep2/cooling-tower-2mw.obj",
+    "blobSha": "9905373373ab6b392bc85aadaa977a57e6d8e16a",
+    "bytes": 35369,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "duct-bundle-800",
+   "kit": "demonic-cyberpunk",
+   "file": "models/duct-bundle-800.glb",
+   "bytes": 14760,
+   "triangles": 168,
+   "bboxMetres": {
+    "min": [
+     -0.75,
+     0.0,
+     -0.81
+    ],
+    "max": [
+     0.75,
+     1.69,
+     0.81
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "galvanised",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div21/duct-bundle-800.obj",
+    "blobSha": "bf896919166324a07387d8e709955f1c8bf3d2a5",
+    "bytes": 14107,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "ev-dcfc",
+   "kit": "demonic-cyberpunk",
+   "file": "models/ev-dcfc.glb",
+   "bytes": 29016,
+   "triangles": 852,
+   "bboxMetres": {
+    "min": [
+     -0.45,
+     0.0,
+     -0.503
+    ],
+    "max": [
+     0.45,
+     2.1,
+     0.25
+    ]
+   },
+   "materials": [
+    {
+     "source": "plant-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "led-screen",
+     "surface": null
+    },
+    {
+     "source": "lamp-green",
+     "surface": null
+    },
+    {
+     "source": "hose",
+     "surface": "worn_stone"
+    },
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cparking/ev-dcfc.obj",
+    "blobSha": "0aefd63a3a49193f9524d859aec4b47e610000e3",
+    "bytes": 45342,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "light-flood-15m",
+   "kit": "demonic-cyberpunk",
+   "file": "models/light-flood-15m.glb",
+   "bytes": 15124,
+   "triangles": 192,
+   "bboxMetres": {
+    "min": [
+     -0.8,
+     0.0,
+     -0.294
+    ],
+    "max": [
+     0.8,
+     14.518,
+     0.225
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "galvanised",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "lamp-white",
+     "surface": null
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/clight/light-flood-15m.obj",
+    "blobSha": "9958902f0bf3832630b396c8b3196f017c71c4b2",
+    "bytes": 15439,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "light-highmast-30m",
+   "kit": "demonic-cyberpunk",
+   "file": "models/light-highmast-30m.glb",
+   "bytes": 39980,
+   "triangles": 1076,
+   "bboxMetres": {
+    "min": [
+     -1.413,
+     0.0,
+     -1.413
+    ],
+    "max": [
+     1.413,
+     30.0,
+     1.413
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "galvanised",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "lamp-white",
+     "surface": null
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/clight/light-highmast-30m.obj",
+    "blobSha": "4cc2493f0cc59bdf305e23a7e080582adce14cea",
+    "bytes": 64374,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "pole-transformer",
+   "kit": "demonic-cyberpunk",
+   "file": "models/pole-transformer.glb",
+   "bytes": 29196,
+   "triangles": 920,
+   "bboxMetres": {
+    "min": [
+     -0.67,
+     0.0,
+     -1.2
+    ],
+    "max": [
+     0.5,
+     12.0,
+     1.2
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cutil/pole-transformer.obj",
+    "blobSha": "b439bb26289a2c31a0f15a0e6e70b9545897740b",
+    "bytes": 47908,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "pv-array-20",
+   "kit": "demonic-cyberpunk",
+   "file": "models/pv-array-20.glb",
+   "bytes": 28240,
+   "triangles": 360,
+   "bboxMetres": {
+    "min": [
+     -5.25,
+     0.0,
+     -0.953
+    ],
+    "max": [
+     5.28,
+     1.155,
+     0.94
+    ]
+   },
+   "materials": [
+    {
+     "source": "galvanised",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "glass-dark",
+     "surface": null
+    },
+    {
+     "source": "plant-blue",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div26/pv-array-20.obj",
+    "blobSha": "45f78fb977de4591de43863ca1c00d02f0c4792f",
+    "bytes": 33058,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "sign-digital",
+   "kit": "demonic-cyberpunk",
+   "file": "models/sign-digital.glb",
+   "bytes": 8912,
+   "triangles": 72,
+   "bboxMetres": {
+    "min": [
+     -1.85,
+     0.0,
+     -0.35
+    ],
+    "max": [
+     1.85,
+     8.0,
+     0.35
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "stone",
+     "surface": "worn_stone"
+    },
+    {
+     "source": "powder-black",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "led-screen",
+     "surface": null
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cadv/sign-digital.obj",
+    "blobSha": "573d2525c94173dfe1da5e894a277f96b509b217",
+    "bytes": 5520,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "switchboard-8panel",
+   "kit": "demonic-cyberpunk",
+   "file": "models/switchboard-8panel.glb",
+   "bytes": 46088,
+   "triangles": 760,
+   "bboxMetres": {
+    "min": [
+     -3.2,
+     0.0,
+     -0.4
+    ],
+    "max": [
+     3.2,
+     2.35,
+     0.435
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "cab-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "lamp-red",
+     "surface": null
+    },
+    {
+     "source": "lamp-amber",
+     "surface": null
+    },
+    {
+     "source": "lamp-white",
+     "surface": null
+    },
+    {
+     "source": "galvanised",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/mep2/switchboard-8panel.obj",
+    "blobSha": "5ae0ebf1cdefb65e50bdd78854da752b62c108fe",
+    "bytes": 54167,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "switchgear-hv",
+   "kit": "demonic-cyberpunk",
+   "file": "models/switchgear-hv.glb",
+   "bytes": 16824,
+   "triangles": 208,
+   "bboxMetres": {
+    "min": [
+     -0.9,
+     0.0,
+     -0.6
+    ],
+    "max": [
+     0.9,
+     1.85,
+     0.635
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "cab-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "lamp-red",
+     "surface": null
+    },
+    {
+     "source": "lamp-amber",
+     "surface": null
+    },
+    {
+     "source": "galvanised",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div26/switchgear-hv.obj",
+    "blobSha": "f0a266c74f792f045088ed5ae1ec3e2f63075418",
+    "bytes": 14793,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "switchgear-lv",
+   "kit": "demonic-cyberpunk",
+   "file": "models/switchgear-lv.glb",
+   "bytes": 36648,
+   "triangles": 576,
+   "bboxMetres": {
+    "min": [
+     -2.4,
+     0.0,
+     -0.4
+    ],
+    "max": [
+     2.4,
+     2.35,
+     0.435
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "cab-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "lamp-red",
+     "surface": null
+    },
+    {
+     "source": "lamp-amber",
+     "surface": null
+    },
+    {
+     "source": "lamp-white",
+     "surface": null
+    },
+    {
+     "source": "galvanised",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div26/switchgear-lv.obj",
+    "blobSha": "d939a27aefb55ebf7e3aa5c84d28dedeedd421e5",
+    "bytes": 40743,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "traffic-light-fixed",
+   "kit": "demonic-cyberpunk",
+   "file": "models/traffic-light-fixed.glb",
+   "bytes": 17868,
+   "triangles": 272,
+   "bboxMetres": {
+    "min": [
+     -0.2,
+     0.0,
+     -0.2
+    ],
+    "max": [
+     0.2,
+     3.95,
+     0.2
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-black",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "lamp-red",
+     "surface": null
+    },
+    {
+     "source": "lamp-amber",
+     "surface": null
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/street/traffic-light-fixed.obj",
+    "blobSha": "953f8e48ceffc11578356ba1ae9062808a500dda",
+    "bytes": 16953,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "transformer-1mva",
+   "kit": "demonic-cyberpunk",
+   "file": "models/transformer-1mva.glb",
+   "bytes": 37388,
+   "triangles": 960,
+   "bboxMetres": {
+    "min": [
+     -1.1,
+     0.0,
+     -0.885
+    ],
+    "max": [
+     1.1,
+     2.752,
+     0.885
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    },
+    {
+     "source": "plant-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div26/transformer-1mva.obj",
+    "blobSha": "399d63fbacaca2843c45396494a5f11116b993e5",
+    "bytes": 55111,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "transformer-5000kva",
+   "kit": "demonic-cyberpunk",
+   "file": "models/transformer-5000kva.glb",
+   "bytes": 37396,
+   "triangles": 960,
+   "bboxMetres": {
+    "min": [
+     -2.0,
+     0.0,
+     -1.4
+    ],
+    "max": [
+     2.0,
+     3.928,
+     1.4
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    },
+    {
+     "source": "plant-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/mep2/transformer-5000kva.obj",
+    "blobSha": "fe2aa68483dd15df63232c7f06caf7d421f38dd1",
+    "bytes": 54377,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "bandstand-9m",
+   "kit": "ruined-stone-wood",
+   "file": "models/bandstand-9m.glb",
+   "bytes": 53624,
+   "triangles": 792,
+   "bboxMetres": {
+    "min": [
+     -5.04,
+     0.0,
+     -5.04
+    ],
+    "max": [
+     5.04,
+     6.5,
+     5.04
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "plant-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "copper",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cpark/bandstand-9m.obj",
+    "blobSha": "6570ab08c849fa63e10c3ba870982f2b7bdb0680",
+    "bytes": 66975,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "bbq-pit",
+   "kit": "ruined-stone-wood",
+   "file": "models/bbq-pit.glb",
+   "bytes": 10072,
+   "triangles": 288,
+   "bboxMetres": {
+    "min": [
+     -0.45,
+     0.0,
+     -0.45
+    ],
+    "max": [
+     0.45,
+     0.35,
+     0.45
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "grating",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cpark/bbq-pit.obj",
+    "blobSha": "487c83c58d76086a48330c5da4471900b8f3517f",
+    "bytes": 13688,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "bench-slat",
+   "kit": "ruined-stone-wood",
+   "file": "models/bench-slat.glb",
+   "bytes": 13464,
+   "triangles": 168,
+   "bboxMetres": {
+    "min": [
+     -0.9,
+     0.0,
+     -0.36
+    ],
+    "max": [
+     0.9,
+     0.85,
+     0.32
+    ]
+   },
+   "materials": [
+    {
+     "source": "cast-iron",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "bench-timber",
+     "surface": "moss_timber"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cfurn/bench-slat.obj",
+    "blobSha": "9e46b9259c1d1f5cf81b21791ddb4ef0d093c502",
+    "bytes": 14239,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "bench-stone",
+   "kit": "ruined-stone-wood",
+   "file": "models/bench-stone.glb",
+   "bytes": 2012,
+   "triangles": 12,
+   "bboxMetres": {
+    "min": [
+     -1.0,
+     0.0,
+     -0.3
+    ],
+    "max": [
+     1.0,
+     0.45,
+     0.3
+    ]
+   },
+   "materials": [
+    {
+     "source": "granite",
+     "surface": "moss_stone"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cfurn/bench-stone.obj",
+    "blobSha": "6a5f8e22fee6bdf00a39f4d95430f15fa1159fa8",
+    "bytes": 889,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "bldg-agricultural-barn",
+   "kit": "ruined-stone-wood",
+   "file": "models/bldg-agricultural-barn.glb",
+   "bytes": 55200,
+   "triangles": 760,
+   "bboxMetres": {
+    "min": [
+     -12.25,
+     -0.2,
+     -6.25
+    ],
+    "max": [
+     12.25,
+     7.274,
+     6.25
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete",
+     "surface": "concrete"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "galvanised",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "glass-dark",
+     "surface": null
+    },
+    {
+     "source": "cladding",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/buildings2/bldg-agricultural-barn.obj",
+    "blobSha": "e07673a720e0d7d7b37f0754bf34819a984b80a9",
+    "bytes": 59196,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "bldg-church",
+   "kit": "ruined-stone-wood",
+   "file": "models/bldg-church.glb",
+   "bytes": 81364,
+   "triangles": 1256,
+   "bboxMetres": {
+    "min": [
+     -15.3,
+     -0.3,
+     -7.725
+    ],
+    "max": [
+     15.725,
+     27.2,
+     7.4
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete",
+     "surface": "concrete"
+    },
+    {
+     "source": "brick-red",
+     "surface": "brick"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "brass",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "glass-dark",
+     "surface": null
+    },
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cbldg/bldg-church.obj",
+    "blobSha": "0f31984e57af2270040bcbd52397ff97542fbf17",
+    "bytes": 99130,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "bldg-civic-hall",
+   "kit": "ruined-stone-wood",
+   "file": "models/bldg-civic-hall.glb",
+   "bytes": 282460,
+   "triangles": 4664,
+   "bboxMetres": {
+    "min": [
+     -26.0,
+     -0.3,
+     -31.476
+    ],
+    "max": [
+     26.0,
+     25.5,
+     16.0
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete",
+     "surface": "concrete"
+    },
+    {
+     "source": "granite",
+     "surface": "moss_stone"
+    },
+    {
+     "source": "stone",
+     "surface": "moss_stone"
+    },
+    {
+     "source": "glass-dark",
+     "surface": null
+    },
+    {
+     "source": "cab-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "copper",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "brass",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-red",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "aluminium",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "plant-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "rope",
+     "surface": "thatch"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cbldg/bldg-civic-hall.obj",
+    "blobSha": "f70bc81aa3df657d57b9b7a2b7ed71cca5c865cb",
+    "bytes": 385335,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "bldg-house-shell",
+   "kit": "ruined-stone-wood",
+   "file": "models/bldg-house-shell.glb",
+   "bytes": 53044,
+   "triangles": 684,
+   "bboxMetres": {
+    "min": [
+     -5.2,
+     -0.15,
+     -4.2
+    ],
+    "max": [
+     5.2,
+     9.099,
+     4.2
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete",
+     "surface": "concrete"
+    },
+    {
+     "source": "container-2",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "glass-dark",
+     "surface": null
+    },
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "plant-blue",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "timber",
+     "surface": "moss_timber"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/buildings/bldg-house-shell.obj",
+    "blobSha": "a31a79407ad3cc44957410c8421687a7ac70af49",
+    "bytes": 60864,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "bldg-timber-frame-shell",
+   "kit": "ruined-stone-wood",
+   "file": "models/bldg-timber-frame-shell.glb",
+   "bytes": 44976,
+   "triangles": 564,
+   "bboxMetres": {
+    "min": [
+     -5.2,
+     -0.15,
+     -4.2
+    ],
+    "max": [
+     5.2,
+     9.099,
+     4.2
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete",
+     "surface": "concrete"
+    },
+    {
+     "source": "plant-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "glass-dark",
+     "surface": null
+    },
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "plant-blue",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "timber",
+     "surface": "moss_timber"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/buildings2/bldg-timber-frame-shell.obj",
+    "blobSha": "4d5e6415eaa946065b0d36be35f1a3dddbb7496c",
+    "bytes": 49357,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "boardwalk-6m",
+   "kit": "ruined-stone-wood",
+   "file": "models/boardwalk-6m.glb",
+   "bytes": 44108,
+   "triangles": 600,
+   "bboxMetres": {
+    "min": [
+     -3.075,
+     0.0,
+     -1.2
+    ],
+    "max": [
+     3.075,
+     0.6,
+     1.2
+    ]
+   },
+   "materials": [
+    {
+     "source": "bench-timber",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cpark/boardwalk-6m.obj",
+    "blobSha": "9192972224b4ee346e41169501195fb2e0739139",
+    "bytes": 50165,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "bollard-fluted",
+   "kit": "ruined-stone-wood",
+   "file": "models/bollard-fluted.glb",
+   "bytes": 17796,
+   "triangles": 456,
+   "bboxMetres": {
+    "min": [
+     -0.132,
+     0.0,
+     -0.132
+    ],
+    "max": [
+     0.132,
+     1.1,
+     0.132
+    ]
+   },
+   "materials": [
+    {
+     "source": "cast-iron",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cfurn/bollard-fluted.obj",
+    "blobSha": "8b61e0d62bba114ab759567d8f608dcad03c0a4a",
+    "bytes": 27363,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "boulder-large",
+   "kit": "ruined-stone-wood",
+   "file": "models/boulder-large.glb",
+   "bytes": 58724,
+   "triangles": 2600,
+   "bboxMetres": {
+    "min": [
+     -0.527,
+     -0.228,
+     -0.845
+    ],
+    "max": [
+     0.719,
+     0.927,
+     0.572
+    ]
+   },
+   "materials": [
+    {
+     "source": "gravel",
+     "surface": "gravel_road"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/earth/boulder-large.obj",
+    "blobSha": "9187b98fbc802d987b894fe41071154d7555013c",
+    "bytes": 128862,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "boulder-small",
+   "kit": "ruined-stone-wood",
+   "file": "models/boulder-small.glb",
+   "bytes": 58724,
+   "triangles": 2600,
+   "bboxMetres": {
+    "min": [
+     -0.333,
+     -0.046,
+     -0.308
+    ],
+    "max": [
+     0.246,
+     0.475,
+     0.335
+    ]
+   },
+   "materials": [
+    {
+     "source": "gravel",
+     "surface": "gravel_road"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/earth/boulder-small.obj",
+    "blobSha": "f40eb8f3d95bf599566f4e6bd5bb117e36c29d32",
+    "bytes": 128929,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "chess-table",
+   "kit": "ruined-stone-wood",
+   "file": "models/chess-table.glb",
+   "bytes": 12004,
+   "triangles": 216,
+   "bboxMetres": {
+    "min": [
+     -0.9,
+     0.0,
+     -0.495
+    ],
+    "max": [
+     0.9,
+     0.764,
+     0.495
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "checker",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cpark/chess-table.obj",
+    "blobSha": "0f5f6bb148258ccac76d8c265dd16196bf84a62a",
+    "bytes": 13603,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "fence-ornamental-spear",
+   "kit": "ruined-stone-wood",
+   "file": "models/fence-ornamental-spear.glb",
+   "bytes": 167040,
+   "triangles": 2684,
+   "bboxMetres": {
+    "min": [
+     -6.05,
+     0.0,
+     -0.05
+    ],
+    "max": [
+     6.05,
+     1.84,
+     0.05
+    ]
+   },
+   "materials": [
+    {
+     "source": "powder-black",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/croad/fence-ornamental-spear.obj",
+    "blobSha": "55c0ab0a32e1c9ad3303adde21a0e8185cc1c32e",
+    "bytes": 252203,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "fence-splitrail",
+   "kit": "ruined-stone-wood",
+   "file": "models/fence-splitrail.glb",
+   "bytes": 15900,
+   "triangles": 284,
+   "bboxMetres": {
+    "min": [
+     -6.05,
+     0.0,
+     -0.05
+    ],
+    "max": [
+     6.05,
+     1.14,
+     0.05
+    ]
+   },
+   "materials": [
+    {
+     "source": "powder-black",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/croad/fence-splitrail.obj",
+    "blobSha": "cf0e933d8fc85c63f0fe4c496156b0dcaa6d0523",
+    "bytes": 18222,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "fence-wood",
+   "kit": "ruined-stone-wood",
+   "file": "models/fence-wood.glb",
+   "bytes": 83996,
+   "triangles": 1244,
+   "bboxMetres": {
+    "min": [
+     -6.05,
+     0.0,
+     -0.05
+    ],
+    "max": [
+     6.05,
+     1.84,
+     0.08
+    ]
+   },
+   "materials": [
+    {
+     "source": "powder-black",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "timber",
+     "surface": "moss_timber"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/croad/fence-wood.obj",
+    "blobSha": "79fe4a416cac4a43ccba2b453e64a059be0efe98",
+    "bytes": 100818,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "footbridge-9m",
+   "kit": "ruined-stone-wood",
+   "file": "models/footbridge-9m.glb",
+   "bytes": 152276,
+   "triangles": 4824,
+   "bboxMetres": {
+    "min": [
+     -4.516,
+     -0.25,
+     -1.3
+    ],
+    "max": [
+     4.516,
+     1.95,
+     1.3
+    ]
+   },
+   "materials": [
+    {
+     "source": "bench-timber",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cpark/footbridge-9m.obj",
+    "blobSha": "eac70401ca87c630c20233c711184c14aebac16c",
+    "bytes": 291904,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "fountain-plaza-3m",
+   "kit": "ruined-stone-wood",
+   "file": "models/fountain-plaza-3m.glb",
+   "bytes": 76652,
+   "triangles": 3120,
+   "bboxMetres": {
+    "min": [
+     -1.5,
+     0.0,
+     -1.5
+    ],
+    "max": [
+     1.5,
+     1.795,
+     1.5
+    ]
+   },
+   "materials": [
+    {
+     "source": "granite",
+     "surface": "moss_stone"
+    },
+    {
+     "source": "water",
+     "surface": null
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cfurn/fountain-plaza-3m.obj",
+    "blobSha": "d4a966be2e7ca73d44f33b6a749ab59c19e51151",
+    "bytes": 162405,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "gazebo-6m",
+   "kit": "ruined-stone-wood",
+   "file": "models/gazebo-6m.glb",
+   "bytes": 52780,
+   "triangles": 780,
+   "bboxMetres": {
+    "min": [
+     -3.36,
+     0.0,
+     -3.36
+    ],
+    "max": [
+     3.36,
+     4.5,
+     3.36
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "bench-timber",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "cladding",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cpark/gazebo-6m.obj",
+    "blobSha": "18bbd0bdc33ca65687556f328f71c2569ad89281",
+    "bytes": 65590,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "glulam-beam",
+   "kit": "ruined-stone-wood",
+   "file": "models/glulam-beam.glb",
+   "bytes": 10528,
+   "triangles": 108,
+   "bboxMetres": {
+    "min": [
+     -6.0,
+     0.0,
+     -0.125
+    ],
+    "max": [
+     6.0,
+     0.997,
+     0.125
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "timber",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div06/glulam-beam.obj",
+    "blobSha": "5cd1da52a8090c0c7dc7625942bc95f2a51f7a32",
+    "bytes": 8644,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "hedge-6m",
+   "kit": "ruined-stone-wood",
+   "file": "models/hedge-6m.glb",
+   "bytes": 121404,
+   "triangles": 5292,
+   "bboxMetres": {
+    "min": [
+     -3.45,
+     0.1,
+     -0.9
+    ],
+    "max": [
+     3.45,
+     2.225,
+     0.9
+    ]
+   },
+   "materials": [
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/planting/hedge-6m.obj",
+    "blobSha": "451b066f591b1b4bc7101f9f2b4e86897317998a",
+    "bytes": 279409,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "light-acorn-4-5m",
+   "kit": "ruined-stone-wood",
+   "file": "models/light-acorn-4-5m.glb",
+   "bytes": 36940,
+   "triangles": 1044,
+   "bboxMetres": {
+    "min": [
+     -0.29,
+     0.0,
+     -0.29
+    ],
+    "max": [
+     0.29,
+     4.5,
+     0.29
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "powder-black",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "lamp-white",
+     "surface": null
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/clight/light-acorn-4-5m.obj",
+    "blobSha": "635d3833c7a4710019a2e2df04d6b39875cdf31a",
+    "bytes": 60661,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "planter-round",
+   "kit": "ruined-stone-wood",
+   "file": "models/planter-round.glb",
+   "bytes": 56948,
+   "triangles": 2372,
+   "bboxMetres": {
+    "min": [
+     -0.6,
+     0.0,
+     -0.6
+    ],
+    "max": [
+     0.6,
+     1.015,
+     0.6
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "mulch",
+     "surface": "dirt"
+    },
+    {
+     "source": "foliage",
+     "surface": "forest_floor"
+    },
+    {
+     "source": "foliage-dark",
+     "surface": "forest_floor"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cfurn/planter-round.obj",
+    "blobSha": "89cd7532e4db52ce8da0c3eabef78a57a4959502",
+    "bytes": 116355,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "retwall-gabion",
+   "kit": "ruined-stone-wood",
+   "file": "models/retwall-gabion.glb",
+   "bytes": 3732,
+   "triangles": 24,
+   "bboxMetres": {
+    "min": [
+     -3.005,
+     0.0,
+     -0.505
+    ],
+    "max": [
+     3.005,
+     1.01,
+     0.505
+    ]
+   },
+   "materials": [
+    {
+     "source": "gravel",
+     "surface": "gravel_road"
+    },
+    {
+     "source": "mesh",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/croad/retwall-gabion.obj",
+    "blobSha": "cc98301dafe1ccc8750525c6068819ae23c8ddf9",
+    "bytes": 1812,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "retwall-timber",
+   "kit": "ruined-stone-wood",
+   "file": "models/retwall-timber.glb",
+   "bytes": 4956,
+   "triangles": 72,
+   "bboxMetres": {
+    "min": [
+     -3.0,
+     0.0,
+     -0.075
+    ],
+    "max": [
+     3.0,
+     0.9,
+     0.075
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/croad/retwall-timber.obj",
+    "blobSha": "2c73f78c509a2d66fee17fe1216153afdc0796aa",
+    "bytes": 4319,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "roof-truss-stack",
+   "kit": "ruined-stone-wood",
+   "file": "models/roof-truss-stack.glb",
+   "bytes": 69252,
+   "triangles": 1464,
+   "bboxMetres": {
+    "min": [
+     -4.515,
+     -0.05,
+     -0.3
+    ],
+    "max": [
+     4.515,
+     2.235,
+     0.3
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div06/roof-truss-stack.obj",
+    "blobSha": "60fd2cd9583875060047c089f5e63331be8cc03e",
+    "bytes": 109357,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "shrub-1m",
+   "kit": "ruined-stone-wood",
+   "file": "models/shrub-1m.glb",
+   "bytes": 107840,
+   "triangles": 4736,
+   "bboxMetres": {
+    "min": [
+     -0.63,
+     -0.016,
+     -0.688
+    ],
+    "max": [
+     0.559,
+     1.014,
+     0.417
+    ]
+   },
+   "materials": [
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    },
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/planting/shrub-1m.obj",
+    "blobSha": "7ef346a704f6f89087ac2c8e62926dfdcacd4642",
+    "bytes": 246408,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "stair-public-4m",
+   "kit": "ruined-stone-wood",
+   "file": "models/stair-public-4m.glb",
+   "bytes": 35572,
+   "triangles": 756,
+   "bboxMetres": {
+    "min": [
+     -2.25,
+     0.0,
+     -2.0
+    ],
+    "max": [
+     2.25,
+     3.367,
+     2.0
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "powder-black",
+     "surface": "metal_siding"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/croad/stair-public-4m.obj",
+    "blobSha": "9c01f47e43819a46d1bfee26c47e5bbcaf09b49c",
+    "bytes": 48809,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "street-clock",
+   "kit": "ruined-stone-wood",
+   "file": "models/street-clock.glb",
+   "bytes": 57688,
+   "triangles": 1572,
+   "bboxMetres": {
+    "min": [
+     -0.42,
+     0.0,
+     -0.24
+    ],
+    "max": [
+     0.42,
+     4.2,
+     0.24
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "powder-black",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "plant-white",
+     "surface": "metal_siding"
+    },
+    {
+     "source": "sign-black",
+     "surface": null
+    },
+    {
+     "source": "brass",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cfurn/street-clock.obj",
+    "blobSha": "79416f406331cabd6e9de4442e4b2191c63c7d30",
+    "bytes": 93966,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "timber-pack-c24",
+   "kit": "ruined-stone-wood",
+   "file": "models/timber-pack-c24.glb",
+   "bytes": 171008,
+   "triangles": 2400,
+   "bboxMetres": {
+    "min": [
+     -2.4,
+     0.0,
+     -0.57
+    ],
+    "max": [
+     2.4,
+     0.91,
+     0.57
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "timber",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div06/timber-pack-c24.obj",
+    "blobSha": "efeb09bd162e041880fff21f1d6ed5c01d78a214",
+    "bytes": 212118,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "tree-douglas-fir",
+   "kit": "ruined-stone-wood",
+   "file": "models/tree-douglas-fir.glb",
+   "bytes": 20000,
+   "triangles": 360,
+   "bboxMetres": {
+    "min": [
+     -5.0,
+     0.0,
+     -5.0
+    ],
+    "max": [
+     5.0,
+     34.591,
+     5.0
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/trees/tree-douglas-fir.obj",
+    "blobSha": "00402a36a31e57dcb9f2a48115b7707bb321c61d",
+    "bytes": 29819,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "tree-hawthorn",
+   "kit": "ruined-stone-wood",
+   "file": "models/tree-hawthorn.glb",
+   "bytes": 184204,
+   "triangles": 8064,
+   "bboxMetres": {
+    "min": [
+     -3.529,
+     0.0,
+     -2.284
+    ],
+    "max": [
+     3.228,
+     6.542,
+     2.484
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/trees/tree-hawthorn.obj",
+    "blobSha": "7e9f177743255c53890ca858c75b7d57785f0de5",
+    "bytes": 432453,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "tree-larch",
+   "kit": "ruined-stone-wood",
+   "file": "models/tree-larch.glb",
+   "bytes": 14676,
+   "triangles": 264,
+   "bboxMetres": {
+    "min": [
+     -4.0,
+     0.0,
+     -4.0
+    ],
+    "max": [
+     4.0,
+     25.341,
+     4.0
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/trees/tree-larch.obj",
+    "blobSha": "2f80725cdd913312ac8e994d46c8c36e63e33401",
+    "bytes": 20750,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "tree-norway-spruce",
+   "kit": "ruined-stone-wood",
+   "file": "models/tree-norway-spruce.glb",
+   "bytes": 14692,
+   "triangles": 264,
+   "bboxMetres": {
+    "min": [
+     -4.0,
+     0.0,
+     -4.0
+    ],
+    "max": [
+     4.0,
+     25.341,
+     4.0
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/trees/tree-norway-spruce.obj",
+    "blobSha": "2f80725cdd913312ac8e994d46c8c36e63e33401",
+    "bytes": 20750,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "tree-oak-semi",
+   "kit": "ruined-stone-wood",
+   "file": "models/tree-oak-semi.glb",
+   "bytes": 184204,
+   "triangles": 8064,
+   "bboxMetres": {
+    "min": [
+     -6.01,
+     0.0,
+     -5.465
+    ],
+    "max": [
+     6.6,
+     11.063,
+     4.984
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/trees/tree-oak-semi.obj",
+    "blobSha": "ac16918a246aac4a4792abac014309bc395efb24",
+    "bytes": 432648,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "tree-scots-pine",
+   "kit": "ruined-stone-wood",
+   "file": "models/tree-scots-pine.glb",
+   "bytes": 13360,
+   "triangles": 240,
+   "bboxMetres": {
+    "min": [
+     -4.5,
+     0.0,
+     -4.5
+    ],
+    "max": [
+     4.5,
+     22.539,
+     4.5
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/trees/tree-scots-pine.obj",
+    "blobSha": "b5b9aa814b79d2789c220c8651acc7cda91c8787",
+    "bytes": 18657,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "tree-sitka-spruce",
+   "kit": "ruined-stone-wood",
+   "file": "models/tree-sitka-spruce.glb",
+   "bytes": 17344,
+   "triangles": 312,
+   "bboxMetres": {
+    "min": [
+     -4.5,
+     0.0,
+     -4.5
+    ],
+    "max": [
+     4.5,
+     29.953,
+     4.5
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/trees/tree-sitka-spruce.obj",
+    "blobSha": "182fd3009935426c80cbec875c8a38af15731b89",
+    "bytes": 25277,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "tree-willow-weeping",
+   "kit": "ruined-stone-wood",
+   "file": "models/tree-willow-weeping.glb",
+   "bytes": 237792,
+   "triangles": 10456,
+   "bboxMetres": {
+    "min": [
+     -6.665,
+     0.0,
+     -6.56
+    ],
+    "max": [
+     6.655,
+     15.192,
+     6.564
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "moss_timber"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/trees/tree-willow-weeping.obj",
+    "blobSha": "6b719d27d20faa6315f5eb02f359d79d8b5d24f2",
+    "bytes": 562950,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lod1": {
+    "file": "models/tree-willow-weeping-lod1.glb",
+    "bytes": 162072,
+    "triangles": 7145,
+    "method": "vertex clustering 0.120 m grid"
+   },
+   "lodNote": "lod1 beyond ~60 m, impostor/cull beyond ~180 m"
+  },
+  {
+   "slug": "asphalt-plant",
+   "kit": "rusty-steampunk",
+   "file": "models/asphalt-plant.glb",
+   "bytes": 535376,
+   "triangles": 69652,
+   "materials": [
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "plant-blue",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "grating",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "galvanised",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-white",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "rubber-flat",
+     "surface": "dirt"
+    },
+    {
+     "source": "spoil",
+     "surface": "dirt"
+    },
+    {
+     "source": "gravel",
+     "surface": "gravel_road"
+    },
+    {
+     "source": "concrete",
+     "surface": "concrete"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "cab-white",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/ACCESS_IS4S",
+    "path": "programs/asphalt-paving/curriculum/work-site-3d/models/asphalt-plant.glb",
+    "blobSha": "22bb8edc1683fe258df0b110aaa48ae238e58d7f",
+    "bytes": 536716,
+    "format": "GLB (materials reskinned in place; geometry untouched, no UVs in source)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m",
+   "requires": [
+    "EXT_meshopt_compression (MeshoptDecoder)"
+   ]
+  },
+  {
+   "slug": "barge-hopper-loaded",
+   "kit": "rusty-steampunk",
+   "file": "models/barge-hopper-loaded.glb",
+   "bytes": 16404,
+   "triangles": 280,
+   "bboxMetres": {
+    "min": [
+     -15.0,
+     0.0,
+     -4.5
+    ],
+    "max": [
+     15.0,
+     4.11,
+     4.5
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-red",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "spoil",
+     "surface": "dirt"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/marine/barge-hopper-loaded.obj",
+    "blobSha": "c8c37862a300a0cff735de8d3e43f4d643c40c32",
+    "bytes": 17921,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "boiler-500kw",
+   "kit": "rusty-steampunk",
+   "file": "models/boiler-500kw.glb",
+   "bytes": 21552,
+   "triangles": 332,
+   "bboxMetres": {
+    "min": [
+     -1.35,
+     0.0,
+     -0.5
+    ],
+    "max": [
+     0.9,
+     1.8,
+     0.52
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-blue",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "glass-dark",
+     "surface": null
+    },
+    {
+     "source": "plant-red",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div21/boiler-500kw.obj",
+    "blobSha": "7fc6691740038027b124d7c67724c09fca643e09",
+    "bytes": 23377,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "cable-drum",
+   "kit": "rusty-steampunk",
+   "file": "models/cable-drum.glb",
+   "bytes": 23592,
+   "triangles": 512,
+   "bboxMetres": {
+    "min": [
+     -0.45,
+     0.0,
+     -0.6
+    ],
+    "max": [
+     0.45,
+     1.2,
+     0.6
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "timber-dark",
+     "surface": "timber_planks"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/power/cable-drum.obj",
+    "blobSha": "f8b9030090a93ebeeb0589f8ff6b1796be75f397",
+    "bytes": 30170,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "calorifier-3000",
+   "kit": "rusty-steampunk",
+   "file": "models/calorifier-3000.glb",
+   "bytes": 18408,
+   "triangles": 500,
+   "bboxMetres": {
+    "min": [
+     -0.825,
+     0.0,
+     -0.825
+    ],
+    "max": [
+     0.825,
+     2.6,
+     1.05
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-white",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-red",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-blue",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/mep2/calorifier-3000.obj",
+    "blobSha": "76d07b78177d64f793c1cb9ee20de78d5339ead3",
+    "bytes": 26018,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "concrete-pipe-1800",
+   "kit": "rusty-steampunk",
+   "file": "models/concrete-pipe-1800.glb",
+   "bytes": 13248,
+   "triangles": 408,
+   "bboxMetres": {
+    "min": [
+     -1.0,
+     0.0,
+     -1.183
+    ],
+    "max": [
+     1.0,
+     2.366,
+     1.183
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "timber-dark",
+     "surface": "timber_planks"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/pipes2/concrete-pipe-1800.obj",
+    "blobSha": "19923dc6e72d9163889d7718305809f96f06fc88",
+    "bytes": 19713,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "cone-40t",
+   "kit": "rusty-steampunk",
+   "file": "models/cone-40t.glb",
+   "bytes": 110200,
+   "triangles": 9442,
+   "materials": [
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "track-steel",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "rubber-flat",
+     "surface": "dirt"
+    },
+    {
+     "source": "galvanised",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/ACCESS_IS4S",
+    "path": "programs/asphalt-paving/curriculum/work-site-3d/models/cone-40t.glb",
+    "blobSha": "7f4c57b07705d6e49958e155be35a35b485d8453",
+    "bytes": 111004,
+    "format": "GLB (materials reskinned in place; geometry untouched, no UVs in source)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m",
+   "requires": [
+    "EXT_meshopt_compression (MeshoptDecoder)"
+   ]
+  },
+  {
+   "slug": "container-20ft",
+   "kit": "rusty-steampunk",
+   "file": "models/container-20ft.glb",
+   "bytes": 105456,
+   "triangles": 1684,
+   "bboxMetres": {
+    "min": [
+     -3.056,
+     0.0,
+     -1.219
+    ],
+    "max": [
+     3.039,
+     2.591,
+     1.219
+    ]
+   },
+   "materials": [
+    {
+     "source": "container",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "galvanised",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "aluminium",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/storage/container-20ft.obj",
+    "blobSha": "52dee8b4c077d8a7cdd7f526840327a5b188954c",
+    "bytes": 140933,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "crane-barge",
+   "kit": "rusty-steampunk",
+   "file": "models/crane-barge.glb",
+   "bytes": 14680,
+   "triangles": 268,
+   "bboxMetres": {
+    "min": [
+     -20.0,
+     0.0,
+     -6.0
+    ],
+    "max": [
+     20.0,
+     9.31,
+     6.0
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-red",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/marine/crane-barge.obj",
+    "blobSha": "175ff659c26631fe922abbbbb484d8ba08626d6d",
+    "bytes": 16648,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "diesel-tank-horizontal",
+   "kit": "rusty-steampunk",
+   "file": "models/diesel-tank-horizontal.glb",
+   "bytes": 37536,
+   "triangles": 1316,
+   "bboxMetres": {
+    "min": [
+     -5.3,
+     0.0,
+     -1.25
+    ],
+    "max": [
+     5.3,
+     3.15,
+     1.25
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div26/diesel-tank-horizontal.obj",
+    "blobSha": "329a89b508e141c8dc20ba56f2cb04f7e6405aa2",
+    "bytes": 67326,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "drum-205",
+   "kit": "rusty-steampunk",
+   "file": "models/drum-205.glb",
+   "bytes": 40956,
+   "triangles": 1720,
+   "bboxMetres": {
+    "min": [
+     -0.308,
+     0.0,
+     -0.308
+    ],
+    "max": [
+     0.308,
+     0.9,
+     0.308
+    ]
+   },
+   "materials": [
+    {
+     "source": "plant-blue",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/waste/drum-205.obj",
+    "blobSha": "fde193aeca8207170f9ca89e95a3357eb71d58f8",
+    "bytes": 81784,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "dumpster-6yd",
+   "kit": "rusty-steampunk",
+   "file": "models/dumpster-6yd.glb",
+   "bytes": 33948,
+   "triangles": 552,
+   "bboxMetres": {
+    "min": [
+     -0.925,
+     0.0,
+     -0.975
+    ],
+    "max": [
+     0.925,
+     1.943,
+     0.975
+    ]
+   },
+   "materials": [
+    {
+     "source": "powder-green",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "sign-white",
+     "surface": null
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "rubber-flat",
+     "surface": "dirt"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cwaste/dumpster-6yd.obj",
+    "blobSha": "646c6e4e1d4c99b2f7870d08843df25d0a93447b",
+    "bytes": 41376,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "fuel-bund-5k",
+   "kit": "rusty-steampunk",
+   "file": "models/fuel-bund-5k.glb",
+   "bytes": 31888,
+   "triangles": 720,
+   "bboxMetres": {
+    "min": [
+     -1.721,
+     0.0,
+     -0.85
+    ],
+    "max": [
+     1.5,
+     1.958,
+     0.917
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    },
+    {
+     "source": "plant-red",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "hose",
+     "surface": "worn_stone"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/power/fuel-bund-5k.obj",
+    "blobSha": "4aa0e8abe230d5bae7f995967faa6cfe9034154e",
+    "bytes": 45245,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "generator-100kva",
+   "kit": "rusty-steampunk",
+   "file": "models/generator-100kva.glb",
+   "bytes": 88956,
+   "triangles": 3220,
+   "bboxMetres": {
+    "min": [
+     -1.55,
+     0.0,
+     -0.61
+    ],
+    "max": [
+     1.55,
+     1.842,
+     0.6
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-white",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "glass-dark",
+     "surface": null
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-red",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/power/generator-100kva.obj",
+    "blobSha": "7f98182bf569f5c5c296f9b4814f7627621ba1a4",
+    "bytes": 176081,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "hydrant",
+   "kit": "rusty-steampunk",
+   "file": "models/hydrant.glb",
+   "bytes": 39904,
+   "triangles": 1424,
+   "bboxMetres": {
+    "min": [
+     -0.269,
+     0.0,
+     -0.279
+    ],
+    "max": [
+     0.269,
+     0.96,
+     0.149
+    ]
+   },
+   "materials": [
+    {
+     "source": "plant-red",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "brass",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cutil/hydrant.obj",
+    "blobSha": "46b1238179f93ffb98d99e126dbc6e6b657a2f8d",
+    "bytes": 72261,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "jersey-barrier-4m",
+   "kit": "rusty-steampunk",
+   "file": "models/jersey-barrier-4m.glb",
+   "bytes": 17836,
+   "triangles": 1536,
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "galvanised",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "reflective",
+     "surface": null
+    },
+    {
+     "source": "hazard-yellow",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/ACCESS_IS4S",
+    "path": "programs/asphalt-paving/curriculum/work-site-3d/models/jersey-barrier-4m.glb",
+    "blobSha": "14248f50da71ee09886ef94696d3d81c2bb1ea82",
+    "bytes": 18452,
+    "format": "GLB (materials reskinned in place; geometry untouched, no UVs in source)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m",
+   "requires": [
+    "EXT_meshopt_compression (MeshoptDecoder)"
+   ]
+  },
+  {
+   "slug": "keg-stack",
+   "kit": "rusty-steampunk",
+   "file": "models/keg-stack.glb",
+   "bytes": 45092,
+   "triangles": 1920,
+   "bboxMetres": {
+    "min": [
+     -0.62,
+     0.0,
+     -0.41
+    ],
+    "max": [
+     0.62,
+     1.2,
+     0.41
+    ]
+   },
+   "materials": [
+    {
+     "source": "aluminium",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "stainless",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cwaste/keg-stack.obj",
+    "blobSha": "91c5981d31b02c9a4816516c47e26558963964d3",
+    "bytes": 90460,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "ladder-6m",
+   "kit": "rusty-steampunk",
+   "file": "models/ladder-6m.glb",
+   "bytes": 45296,
+   "triangles": 1080,
+   "bboxMetres": {
+    "min": [
+     -0.212,
+     -0.005,
+     -0.215
+    ],
+    "max": [
+     1.832,
+     6.005,
+     0.215
+    ]
+   },
+   "materials": [
+    {
+     "source": "aluminium",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "rubber-flat",
+     "surface": "dirt"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/access2/ladder-6m.obj",
+    "blobSha": "eda631511289f73c2a07d66c1d93893216f89a75",
+    "bytes": 67320,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "manhole-ring-2100x750",
+   "kit": "rusty-steampunk",
+   "file": "models/manhole-ring-2100x750.glb",
+   "bytes": 9680,
+   "triangles": 240,
+   "bboxMetres": {
+    "min": [
+     -1.21,
+     0.0,
+     -1.16
+    ],
+    "max": [
+     1.21,
+     0.8,
+     1.16
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/pipes2/manhole-ring-2100x750.obj",
+    "blobSha": "6528ff34e1bc43af1e5a45da83d1841d7a4e4115",
+    "bytes": 11992,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "muck-skip-rail",
+   "kit": "rusty-steampunk",
+   "file": "models/muck-skip-rail.glb",
+   "bytes": 57160,
+   "triangles": 1276,
+   "bboxMetres": {
+    "min": [
+     -2.3,
+     0.0,
+     -1.0
+    ],
+    "max": [
+     2.3,
+     1.8,
+     1.0
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-red",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "gravel",
+     "surface": "gravel_road"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/tunnel/muck-skip-rail.obj",
+    "blobSha": "5effbe26c3756bd02c3144d435e027e98df4318a",
+    "bytes": 81104,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "pallet",
+   "kit": "rusty-steampunk",
+   "file": "models/pallet.glb",
+   "bytes": 18352,
+   "triangles": 240,
+   "bboxMetres": {
+    "min": [
+     -0.6,
+     0.0,
+     -0.4
+    ],
+    "max": [
+     0.6,
+     0.144,
+     0.4
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "timber-dark",
+     "surface": "timber_planks"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/storage/pallet.obj",
+    "blobSha": "62dccd731f2cba1b055b22b3e811cb90e725a792",
+    "bytes": 19309,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "pipe-bundle-steel-100",
+   "kit": "rusty-steampunk",
+   "file": "models/pipe-bundle-steel-100.glb",
+   "bytes": 37700,
+   "triangles": 888,
+   "bboxMetres": {
+    "min": [
+     -3.0,
+     0.0,
+     -0.31
+    ],
+    "max": [
+     3.0,
+     0.5,
+     0.31
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div21/pipe-bundle-steel-100.obj",
+    "blobSha": "c80a4037323e5ecf596d62cb4f4905af67b6ec2d",
+    "bytes": 52346,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "pipe-stack-600",
+   "kit": "rusty-steampunk",
+   "file": "models/pipe-stack-600.glb",
+   "bytes": 40772,
+   "triangles": 952,
+   "bboxMetres": {
+    "min": [
+     -3.0,
+     0.0,
+     -1.26
+    ],
+    "max": [
+     3.0,
+     2.1,
+     1.26
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "plant-orange",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/pipes2/pipe-stack-600.obj",
+    "blobSha": "0cd19a50618a193357114b629d9ccb1413d1f4e0",
+    "bytes": 56387,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "pole-distribution",
+   "kit": "rusty-steampunk",
+   "file": "models/pole-distribution.glb",
+   "bytes": 20176,
+   "triangles": 688,
+   "bboxMetres": {
+    "min": [
+     -0.166,
+     0.0,
+     -1.2
+    ],
+    "max": [
+     0.5,
+     12.0,
+     1.2
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cutil/pole-distribution.obj",
+    "blobSha": "b15a44cf468492160ee928b87f42f3adf69b06c5",
+    "bytes": 33612,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "process-silo",
+   "kit": "rusty-steampunk",
+   "file": "models/process-silo.glb",
+   "bytes": 461100,
+   "triangles": 18596,
+   "bboxMetres": {
+    "min": [
+     -1.922,
+     0.0,
+     -2.1
+    ],
+    "max": [
+     1.8,
+     14.3,
+     1.8
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-white",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-yellow",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "galvanised",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div40/process-silo.obj",
+    "blobSha": "9832c4b29dc7924e0f83522b7f470ee0feacaf47",
+    "bytes": 1048649,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lod1": {
+    "file": "models/process-silo-lod1.glb",
+    "bytes": 44696,
+    "triangles": 1254,
+    "method": "vertex clustering 0.096 m grid"
+   },
+   "lodNote": "lod1 beyond ~60 m, impostor/cull beyond ~180 m"
+  },
+  {
+   "slug": "process-tank-6m",
+   "kit": "rusty-steampunk",
+   "file": "models/process-tank-6m.glb",
+   "bytes": 356368,
+   "triangles": 14456,
+   "bboxMetres": {
+    "min": [
+     -4.2,
+     0.0,
+     -3.025
+    ],
+    "max": [
+     3.025,
+     8.736,
+     3.025
+    ]
+   },
+   "materials": [
+    {
+     "source": "plant-white",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "galvanised",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-red",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div40/process-tank-6m.obj",
+    "blobSha": "ce41720e5be49b29cfd4b7f9c73dfcc908e3f059",
+    "bytes": 797576,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lod1": {
+    "file": "models/process-tank-6m-lod1.glb",
+    "bytes": 44596,
+    "triangles": 1454,
+    "method": "vertex clustering 0.080 m grid"
+   },
+   "lodNote": "lod1 beyond ~60 m, impostor/cull beyond ~180 m"
+  },
+  {
+   "slug": "propane-tank-1000",
+   "kit": "rusty-steampunk",
+   "file": "models/propane-tank-1000.glb",
+   "bytes": 32776,
+   "triangles": 1200,
+   "bboxMetres": {
+    "min": [
+     -2.45,
+     0.0,
+     -0.453
+    ],
+    "max": [
+     2.45,
+     1.55,
+     0.45
+    ]
+   },
+   "materials": [
+    {
+     "source": "plant-white",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "sign-red",
+     "surface": null
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/cwaste/propane-tank-1000.obj",
+    "blobSha": "4beec8db44c49c4e09432f0ddc6957d3025bdcbb",
+    "bytes": 57287,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "propane-tank-1000-is4s",
+   "kit": "rusty-steampunk",
+   "file": "models/propane-tank-1000-is4s.glb",
+   "bytes": 13876,
+   "triangles": 1200,
+   "materials": [
+    {
+     "source": "plant-white",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "sign-red",
+     "surface": null
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/ACCESS_IS4S",
+    "path": "programs/asphalt-paving/curriculum/work-site-3d/models/propane-tank-1000.glb",
+    "blobSha": "b4250a3286bee66e4b2281585a7ba97600326785",
+    "bytes": 14508,
+    "format": "GLB (materials reskinned in place; geometry untouched, no UVs in source)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m",
+   "requires": [
+    "EXT_meshopt_compression (MeshoptDecoder)"
+   ]
+  },
+  {
+   "slug": "pump-skid-twin",
+   "kit": "rusty-steampunk",
+   "file": "models/pump-skid-twin.glb",
+   "bytes": 32828,
+   "triangles": 704,
+   "bboxMetres": {
+    "min": [
+     -0.9,
+     0.0,
+     -0.6
+    ],
+    "max": [
+     0.9,
+     1.13,
+     0.6
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-blue",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div21/pump-skid-twin.obj",
+    "blobSha": "283c3506178eda972e3b218a526fed2b950eb2ea",
+    "bytes": 44141,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "rail-locomotive",
+   "kit": "rusty-steampunk",
+   "file": "models/rail-locomotive.glb",
+   "bytes": 82496,
+   "triangles": 1736,
+   "bboxMetres": {
+    "min": [
+     -10.8,
+     0.0,
+     -1.325
+    ],
+    "max": [
+     10.8,
+     4.15,
+     1.325
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-yellow",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "glass-dark",
+     "surface": null
+    },
+    {
+     "source": "lamp-white",
+     "surface": null
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/rail/rail-locomotive.obj",
+    "blobSha": "a7b0ba0a3d677d6d96ed8255d3e9753c55cc0cce",
+    "bytes": 118509,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "rail-wagon-flat",
+   "kit": "rusty-steampunk",
+   "file": "models/rail-wagon-flat.glb",
+   "bytes": 53092,
+   "triangles": 1244,
+   "bboxMetres": {
+    "min": [
+     -10.1,
+     0.0,
+     -1.35
+    ],
+    "max": [
+     10.1,
+     1.3,
+     1.35
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/rail/rail-wagon-flat.obj",
+    "blobSha": "3be8dfc7859abab4674c1990a0f23011bf5ad27a",
+    "bytes": 78405,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "rail-wagon-hopper",
+   "kit": "rusty-steampunk",
+   "file": "models/rail-wagon-hopper.glb",
+   "bytes": 57176,
+   "triangles": 1276,
+   "bboxMetres": {
+    "min": [
+     -10.1,
+     0.0,
+     -1.35
+    ],
+    "max": [
+     10.1,
+     3.6,
+     1.35
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-red",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "gravel",
+     "surface": "gravel_road"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/rail/rail-wagon-hopper.obj",
+    "blobSha": "37f04e7e7561de4e30b4c4453d5639642b39f652",
+    "bytes": 81244,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "rail-wagon-tank",
+   "kit": "rusty-steampunk",
+   "file": "models/rail-wagon-tank.glb",
+   "bytes": 84488,
+   "triangles": 2508,
+   "bboxMetres": {
+    "min": [
+     -10.65,
+     0.0,
+     -1.35
+    ],
+    "max": [
+     10.65,
+     3.85,
+     1.35
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/rail/rail-wagon-tank.obj",
+    "blobSha": "50029f28c1b3fde91a5aaec0cd151a3994f62240",
+    "bytes": 149430,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "scaffold-run",
+   "kit": "rusty-steampunk",
+   "file": "models/scaffold-run.glb",
+   "bytes": 214604,
+   "triangles": 4944,
+   "bboxMetres": {
+    "min": [
+     -2.665,
+     0.0,
+     -0.631
+    ],
+    "max": [
+     2.665,
+     9.0,
+     0.631
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "galvanised",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "timber",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "ply",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "aluminium",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "netting",
+     "surface": "thatch"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/access/scaffold-run.obj",
+    "blobSha": "e7ee0dc1249a3c975d6f392fd3a62c1a87488897",
+    "bytes": 342447,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "sheet-pile-run-6m",
+   "kit": "rusty-steampunk",
+   "file": "models/sheet-pile-run-6m.glb",
+   "bytes": 15456,
+   "triangles": 242,
+   "bboxMetres": {
+    "min": [
+     -3.0,
+     0.0,
+     -0.235
+    ],
+    "max": [
+     3.0,
+     9.0,
+     0.47
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div31/sheet-pile-run-6m.obj",
+    "blobSha": "dde496abc93cb44c64483157bcb0b23eb0645e9c",
+    "bytes": 17140,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "skip-8yd",
+   "kit": "rusty-steampunk",
+   "file": "models/skip-8yd.glb",
+   "bytes": 43048,
+   "triangles": 1560,
+   "bboxMetres": {
+    "min": [
+     -1.83,
+     0.0,
+     -0.986
+    ],
+    "max": [
+     1.83,
+     1.23,
+     0.986
+    ]
+   },
+   "materials": [
+    {
+     "source": "plant-yellow",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "reflective",
+     "surface": null
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/waste/skip-8yd.obj",
+    "blobSha": "01844e574b6aa9b1672e549fae10af35a6cad38e",
+    "bytes": 79222,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "sleeper-stack",
+   "kit": "rusty-steampunk",
+   "file": "models/sleeper-stack.glb",
+   "bytes": 14736,
+   "triangles": 168,
+   "bboxMetres": {
+    "min": [
+     -1.25,
+     0.0,
+     -1.605
+    ],
+    "max": [
+     1.25,
+     1.779,
+     1.605
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/rail/sleeper-stack.obj",
+    "blobSha": "1d88609af8919199d60ed429ebeb91cadfda5751",
+    "bytes": 13763,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "stack-15m",
+   "kit": "rusty-steampunk",
+   "file": "models/stack-15m.glb",
+   "bytes": 449268,
+   "triangles": 18408,
+   "bboxMetres": {
+    "min": [
+     -1.02,
+     0.0,
+     -1.02
+    ],
+    "max": [
+     1.02,
+     15.25,
+     1.02
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "galvanised",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "grating",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "lamp-red",
+     "surface": null
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div40/stack-15m.obj",
+    "blobSha": "886791a543224f955536a76c923311ed59b28357",
+    "bytes": 1028648,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lod1": {
+    "file": "models/stack-15m-lod1.glb",
+    "bytes": 44536,
+    "triangles": 1306,
+    "method": "vertex clustering 0.097 m grid"
+   },
+   "lodNote": "lod1 beyond ~60 m, impostor/cull beyond ~180 m"
+  },
+  {
+   "slug": "steel-beam-bundle-ub",
+   "kit": "rusty-steampunk",
+   "file": "models/steel-beam-bundle-ub.glb",
+   "bytes": 23448,
+   "triangles": 336,
+   "bboxMetres": {
+    "min": [
+     -6.0,
+     0.0,
+     -0.255
+    ],
+    "max": [
+     6.0,
+     0.73,
+     0.255
+    ]
+   },
+   "materials": [
+    {
+     "source": "timber-dark",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "steel-grey",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div05/steel-beam-bundle-ub.obj",
+    "blobSha": "d3f5bf8e9337066eef702ae59aec03e0603847fa",
+    "bytes": 24788,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "stockpile-crushed",
+   "kit": "rusty-steampunk",
+   "file": "models/stockpile-crushed.glb",
+   "bytes": 37632,
+   "triangles": 6408,
+   "materials": [
+    {
+     "source": "concrete",
+     "surface": "concrete"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/ACCESS_IS4S",
+    "path": "programs/asphalt-paving/curriculum/work-site-3d/models/stockpile-crushed.glb",
+    "blobSha": "e52f3d2b3ea2e59b6f910951af222d462f39443e",
+    "bytes": 37764,
+    "format": "GLB (materials reskinned in place; geometry untouched, no UVs in source)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m",
+   "requires": [
+    "EXT_meshopt_compression (MeshoptDecoder)"
+   ]
+  },
+  {
+   "slug": "stockpile-spoil",
+   "kit": "rusty-steampunk",
+   "file": "models/stockpile-spoil.glb",
+   "bytes": 37816,
+   "triangles": 6408,
+   "materials": [
+    {
+     "source": "spoil",
+     "surface": "dirt"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/ACCESS_IS4S",
+    "path": "programs/asphalt-paving/curriculum/work-site-3d/models/stockpile-spoil.glb",
+    "blobSha": "afb7aa54eb0fdee9f0faacbc161d30d346541643",
+    "bytes": 37924,
+    "format": "GLB (materials reskinned in place; geometry untouched, no UVs in source)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m",
+   "requires": [
+    "EXT_meshopt_compression (MeshoptDecoder)"
+   ]
+  },
+  {
+   "slug": "tower-scaffold-3m",
+   "kit": "rusty-steampunk",
+   "file": "models/tower-scaffold-3m.glb",
+   "bytes": 95252,
+   "triangles": 2276,
+   "bboxMetres": {
+    "min": [
+     -1.0,
+     -0.06,
+     -1.725
+    ],
+    "max": [
+     1.0,
+     4.0,
+     0.4
+    ]
+   },
+   "materials": [
+    {
+     "source": "rubber-flat",
+     "surface": "dirt"
+    },
+    {
+     "source": "aluminium",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "ply",
+     "surface": "timber_planks"
+    },
+    {
+     "source": "plant-yellow",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/access2/tower-scaffold-3m.obj",
+    "blobSha": "8ff439556d4cc0aa0a9a412ec313f6f1fe2891c4",
+    "bytes": 148429,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "trench-box-3m",
+   "kit": "rusty-steampunk",
+   "file": "models/trench-box-3m.glb",
+   "bytes": 30228,
+   "triangles": 488,
+   "bboxMetres": {
+    "min": [
+     -1.5,
+     0.0,
+     -0.62
+    ],
+    "max": [
+     1.5,
+     2.0,
+     0.62
+    ]
+   },
+   "materials": [
+    {
+     "source": "plant-yellow",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "wear-steel",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/div31/trench-box-3m.obj",
+    "blobSha": "6ac204339646fa2cc194e946d84a8137c3c31728",
+    "bytes": 35496,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "tunnel-ring-6m",
+   "kit": "rusty-steampunk",
+   "file": "models/tunnel-ring-6m.glb",
+   "bytes": 34752,
+   "triangles": 600,
+   "bboxMetres": {
+    "min": [
+     -0.75,
+     0.0,
+     -3.35
+    ],
+    "max": [
+     0.75,
+     6.7,
+     3.35
+    ]
+   },
+   "materials": [
+    {
+     "source": "concrete-cast",
+     "surface": "concrete"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/tunnel/tunnel-ring-6m.obj",
+    "blobSha": "93b6ba0e9d37bcd6748d885b423885dfa86462a9",
+    "bytes": 47935,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "water-tank-10k",
+   "kit": "rusty-steampunk",
+   "file": "models/water-tank-10k.glb",
+   "bytes": 82312,
+   "triangles": 3104,
+   "bboxMetres": {
+    "min": [
+     -1.6,
+     0.0,
+     -1.267
+    ],
+    "max": [
+     1.267,
+     2.52,
+     1.267
+    ]
+   },
+   "materials": [
+    {
+     "source": "plant-green",
+     "surface": "forest_floor"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "brass",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "galvanised",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/power/water-tank-10k.obj",
+    "blobSha": "1286bc3606c6725072b314419dc526592718dbe0",
+    "bytes": 161039,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  },
+  {
+   "slug": "workboat",
+   "kit": "rusty-steampunk",
+   "file": "models/workboat.glb",
+   "bytes": 14668,
+   "triangles": 268,
+   "bboxMetres": {
+    "min": [
+     -9.0,
+     0.0,
+     -3.5
+    ],
+    "max": [
+     9.0,
+     7.31,
+     3.5
+    ]
+   },
+   "materials": [
+    {
+     "source": "steel-black",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "plant-red",
+     "surface": "rust_metal"
+    },
+    {
+     "source": "steel-dark",
+     "surface": "rust_metal"
+    }
+   ],
+   "source": {
+    "repo": "GOSTROGIS/access-trades-world",
+    "path": "Assets/ACCESS/Slipcurve/Models/marine/workboat.obj",
+    "blobSha": "028e67126ccb3b3d47451aa256edc946aaa9e7bf",
+    "bytes": 16388,
+    "format": "OBJ (metres, Y-up, no UVs; box-projected UVs generated)"
+   },
+   "lodNote": "single LOD; cull beyond ~180 m"
+  }
+ ]
+}
